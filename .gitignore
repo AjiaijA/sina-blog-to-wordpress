@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Secrets and authentication material
+.env
+.env.*
+.secrets/
+cookie.txt
+cookie-*.txt
+cookie_*.txt
+wp_import_config.txt
+*credentials*
+*secret*
+
+# Personal archives and generated migration data
+sina_public/
+sina_owner/
+sina_hidden/
+downloads/
+published*/
+_trash/
+*.html
+*.utf8.html
+index*.json
+hidden_*.json
+hidden_*.csv
+import_*.txt
+import_report*.json
+
+# Release artifacts
+dist/
+*.zip

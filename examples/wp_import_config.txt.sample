@@ -1,0 +1,8 @@
+# 复制为仓库之外的私密文件，例如 C:\sina2wp-secrets\wp_import_config.txt
+# 切勿把真实账号或应用密码提交到 GitHub。
+WP_BASE=https://example.com
+WP_USER=your_wordpress_username
+WP_APP_PASSWORD=xxxx xxxx xxxx xxxx xxxx xxxx
+
+DEFAULT_CATEGORY_SLUG=timemachine
+DEFAULT_CATEGORY_NAME=时光机
