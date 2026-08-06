@@ -4,4 +4,4 @@ lxml>=5,<7
 python-dateutil>=2.9,<3
 python-slugify>=8,<9
 pypinyin>=0.55,<1
-tzdata>=2025.2
+tzdata>=2026.3
