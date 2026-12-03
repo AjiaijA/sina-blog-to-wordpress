@@ -1,5 +1,5 @@
 requests>=2.32,<3
-beautifulsoup4>=4.12,<5
+beautifulsoup4>=4.15.0,<5
 lxml>=5,<7
 python-dateutil>=2.9,<3
 python-slugify>=8,<9
